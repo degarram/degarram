@@ -10,12 +10,14 @@ Desarrollo de aplicaciones web y multiplataforma orientadas a arquitecturas modu
 
 ## Stack Tecnológico
 
-| Categoría | Tecnologías |
-| :--- | :---: |
-| **Frontend & UI** | [![Angular](assets/icons/angular.svg)](https://angular.dev) [![TypeScript](assets/icons/typescript.svg)](https://www.typescriptlang.org) [![JavaScript](assets/icons/javascript.svg)](https://developer.mozilla.org/docs/Web/JavaScript) [![HTML5](assets/icons/html5.svg)](https://html.spec.whatwg.org) [![CSS](assets/icons/css.svg)](https://www.w3.org/Style/CSS/) [![SCSS](assets/icons/sass.svg)](https://sass-lang.com) [![Bootstrap](assets/icons/bootstrap.svg)](https://getbootstrap.com) [![Jetpack Compose](assets/icons/jetpackcompose.svg)](https://developer.android.com/jetpack/compose) |
-| **Backend & APIs** | [![Node.js](assets/icons/nodedotjs.svg)](https://nodejs.org) [![Express](assets/icons/express.svg)](https://expressjs.com) [![Java](assets/icons/openjdk.svg)](https://openjdk.org) [![Spring Boot](assets/icons/springboot.svg)](https://spring.io/projects/spring-boot) [![Kotlin](assets/icons/kotlin.svg)](https://kotlinlang.org) [![Python](assets/icons/python.svg)](https://www.python.org) [![.NET](assets/icons/dotnet.svg)](https://dotnet.microsoft.com) |
-| **Datos & BaaS** | [![PostgreSQL](assets/icons/postgresql.svg)](https://www.postgresql.org) [![Supabase](assets/icons/supabase.svg)](https://supabase.com) |
-| **DevOps & Sistemas** | [![Docker](assets/icons/docker.svg)](https://www.docker.com) [![GitHub Actions](assets/icons/githubactions.svg)](https://github.com/features/actions) [![Git](assets/icons/git.svg)](https://git-scm.com) [![Linux](assets/icons/linux.svg)](https://www.kernel.org) [![Debian](assets/icons/debian.svg)](https://www.debian.org) [![Cloudflare](assets/icons/cloudflare.svg)](https://www.cloudflare.com) |
+| Área | Lenguajes / Estándares | Frameworks, Librerías y Herramientas |
+| :--- | :---: | :---: |
+| **Web Frontend & UI** | [![HTML5](assets/icons/html5.svg)](https://html.spec.whatwg.org) [![CSS](assets/icons/css.svg)](https://www.w3.org/Style/CSS/) [![JavaScript](assets/icons/javascript.svg)](https://developer.mozilla.org/docs/Web/JavaScript) [![TypeScript](assets/icons/typescript.svg)](https://www.typescriptlang.org) | [![Angular](assets/icons/angular.svg)](https://angular.dev) [![Sass](assets/icons/sass.svg)](https://sass-lang.com) [![Bootstrap](assets/icons/bootstrap.svg)](https://getbootstrap.com) [![Material Design](assets/icons/materialdesign.svg)](https://m3.material.io/) |
+| **Backend & Enterprise** | [![Java](assets/icons/java.svg)](https://www.java.com/) Kotlin · Python · C# / .NET | Spring Boot · Jakarta EE · Node.js · Express |
+| **Multiplataforma & Desktop** | Kotlin · C# | Kotlin Multiplatform · Jetpack Compose · WinForms · Android Studio |
+| **Datos & BaaS** | SQL · PL/SQL · XML (DTD, XSD, XPath, XSL) | PostgreSQL · Supabase |
+| **Cloud & Despliegue** | — | Google Cloud Functions · Cloudflare · GitHub Pages |
+| **DevOps, Build & Sistemas** | — | Docker · Git · GitHub Actions · Vite · Linux · Debian |
 
 ---
 
