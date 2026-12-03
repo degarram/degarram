@@ -1,10 +1,1 @@
-<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M40 40H8V8H40L23.67 23.765L40 40Z" fill="url(#paint0_radial_12862_5799)"/>
-<defs>
-<radialGradient id="paint0_radial_12862_5799" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 8) rotate(180) scale(32)">
-<stop stop-color="#E44857"/>
-<stop offset="0.504494" stop-color="#C711E1"/>
-<stop offset="1" stop-color="#7F52FF"/>
-</radialGradient>
-</defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="8 8 32 32"><path fill="url(#a)" d="M40 40H8V8h32L23.67 23.765z" /><defs><radialGradient id="a" cx="40" cy="8" r="32" gradientUnits="userSpaceOnUse"><stop stop-color="#E44857" /><stop offset=".5045" stop-color="#C711E1" /><stop offset="1" stop-color="#7F52FF" /></radialGradient></defs></svg>
